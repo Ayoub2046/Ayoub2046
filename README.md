@@ -23,10 +23,10 @@ I build practical digital products and explore AI solutions for real-world probl
 
 ## Selected Projects
 
-- **[SomaliDatasets](https://github.com/Ayoub2046/SomaliDatasets)** — Somali-language datasets and language technology.
-- **[TTS-STT-APP](https://github.com/Ayoub2046/TTS-STT-APP)** — Speech technology application.
+- **[CaawiyeAI / SomaliDatasets](https://github.com/Ayoub2046/SomaliDatasets)** — a community platform for collecting Somali voice data to support speech and language technology.
+- **[MaayMaxaa DataHub](https://github.com/Ayoub2046/TTS-STT-APP)** — a platform for collecting, reviewing, and publishing Maay–Maxaa parallel translation data.
 - **[Climate Risk Prediction](https://github.com/Ayoub2046/Climent-Action-Change)** — Exploring AI and data-driven climate-risk prediction.
-- **[Baidoa Bedrock ICT Campus](https://github.com/Ayoub2046/BAIDOA-BEDROCK-ICT-COMPUS)** — Education and campus management software.
+- **[Baidoa Bedrock ICT Campus](https://github.com/Ayoub2046/BAIDOA-BEDROCK-ICT-COMPUS)** — school-management software; repository documentation needs an update to match the current project.
 - **[AyuobOS](https://github.com/Ayoub2046/AyuobOs)** — Personal software project.
 
 ## Research & Learning
