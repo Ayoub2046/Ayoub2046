@@ -1,50 +1,55 @@
-<!-- Banner -->
-<h1 align="center">👋 Hi, I'm Ayuob Adan Abdi</h1>
-<h3 align="center">🌍 Somali IT Student | Tech Researcher | CEO of AyoubDesignDev</h3>
+# Hi, I'm Ayuob Adan Abdi 👋
+
+### Software Developer · AI/ML & NLP Enthusiast · ICT Researcher
+
+I build practical digital products and explore AI solutions for real-world problems, with a particular interest in Somali-language technology and digital inclusion.
+
+- 🎓 IT student at **Zamzam University of Science and Technology**
+- 🚀 Founder of **JSOM TECH**
+- 💻 Interested in full-stack engineering, SaaS, and backend systems
+- 🤖 Exploring machine learning, natural language processing, and speech technology
+- 🌦️ Applying data and AI to climate-risk challenges
+- 📖 Research: *Challenges of Internet Connectivity and Digital Inclusion in Baidoa, Somalia*
+
+## Focus Areas
+
+| Area | Technologies and topics |
+|---|---|
+| Programming | Python, JavaScript, TypeScript, SQL |
+| Web engineering | React, Node.js, Express, Astro |
+| Data & AI | NumPy, Pandas, scikit-learn, machine learning, NLP |
+| Databases | PostgreSQL, Supabase |
+| Workflow | Git, GitHub, REST APIs |
+
+## Selected Projects
+
+- **[SomaliDatasets](https://github.com/Ayoub2046/SomaliDatasets)** — Somali-language datasets and language technology.
+- **[TTS-STT-APP](https://github.com/Ayoub2046/TTS-STT-APP)** — Speech technology application.
+- **[Climate Risk Prediction](https://github.com/Ayoub2046/Climent-Action-Change)** — Exploring AI and data-driven climate-risk prediction.
+- **[Baidoa Bedrock ICT Campus](https://github.com/Ayoub2046/BAIDOA-BEDROCK-ICT-COMPUS)** — Education and campus management software.
+- **[AyuobOS](https://github.com/Ayoub2046/AyuobOs)** — Personal software project.
+
+## Research & Learning
+
+I am strengthening my skills in Python, machine learning, NLP, software architecture, automated testing, and collaborative open-source development.
+
+## Open Source
+
+I value readable code, useful documentation, tests, thoughtful code review, and collaboration. I’m interested in contributing to projects that make technology more accessible and useful.
+
+## Connect
+
+- **Portfolio:** https://ayoups-portofolio.jsomtech.com
+- **JSOM TECH:** https://jsomtech.com
+- **Email:** ayoubadamupdy@gmail.com
+- **Facebook:** https://facebook.com/EngAyuobAdanAbdi
+
+---
 
 <p align="center">
-  <em>"Tech isn’t just for profit — it’s a tool for progress."</em>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ayoub2046&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoub2046&layout=compact&hide_border=true" alt="Most used languages"/>
 </p>
 
----
-
-## 🚀 About Me
-- 💻 Building **digital solutions** for schools, startups, and small businesses  
-- 📊 Researching **digital inclusion & tech accessibility** in Somalia  
-- 🎨 Passionate about **branding & UI/UX design** for local startups  
-
----
-
-## 📘 Publication
-📖 **Challenges of Internet Connectivity and Digital Inclusion in Baidoa, Somalia**  
-_A paper highlighting barriers and solutions for digital access in my region._
-
----
-
-## 🌱 Currently Learning
-- ⚡ Full-stack development: **JavaScript, React, Node.js**  
-- 📱 Mobile apps: **Android (Java/Kotlin)**  
-
----
-
-## 📫 Connect With Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-link"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/></a>
-  <a href="https://facebook.com/EngAyuobAdanAbdi"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="mailto:Ayoubadamupdy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
-
-## 🏆 Highlights
-- Founder of **RecentTech** & **AyoubDesignDev**  
-- Projects: **BloodBank Pro**, **AI-driven Climate Risk Prediction**, **Smart Hospital Management**  
-- Advocate for **digital inclusion** & **youth empowerment in Somalia**  
+<p align="center"><i>Building technology that solves real-world problems.</i></p>
