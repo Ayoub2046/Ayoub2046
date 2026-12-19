@@ -81,6 +81,10 @@ currently_learning:
   <a href="https://github.com/Ayoub2046?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-123B5D?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
 </p>
 
+## 📅 Engineering Contribution Tracker
+
+I track weekly engineering work, project improvements, tests, and monthly reviews in my [2027 Contribution Tracker](./CONTRIBUTION_TRACKER.md).
+
 ## 🧰 Tech Stack
 
 <p align="center">
