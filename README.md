@@ -124,7 +124,6 @@ currently_learning:
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://facebook.com/EngAyuobAdanAbdi"><img src="https://img.shields.io/badge/Facebook-Follow-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
   <a href="https://jsomtech.com"><img src="https://img.shields.io/badge/JSOM_TECH-Website-1F6B78?style=for-the-badge&logo=googlechrome&logoColor=white" alt="JSOM TECH website"/></a>
   <a href="mailto:ayoubadamupdy@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
