@@ -1,11 +1,11 @@
-<!--
-  GitHub Profile README for Ayoub2046
-  Keep this profile focused on real projects, skills, and learning goals.
--->
+<!-- GitHub Profile README for Ayoub2046 -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,50:123B5D,100:1F6B78&height=210&section=header&text=AYUOB%20ADAN%20ABDI&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20%26%20NLP%20Enthusiast&descAlignY=59&descSize=16" width="100%" alt="Ayuob Adan Abdi profile banner"/>
+  <img src="https://raw.githubusercontent.com/Ayoub2046/Ayoub2046/main/assets/profile-cover.webp" width="100%" alt="A developer working at a laptop in a dark workspace"/>
+
+  <h1>Hi, I'm Ayuob Adan Abdi 👋</h1>
+  <h3>Full-Stack Developer · AI/ML & NLP Enthusiast · ICT Researcher</h3>
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=39D0C8&center=true&vCenter=true&width=650&lines=Building+useful+software+for+real-world+problems;Exploring+AI%2C+Machine+Learning+%26+NLP;Working+on+Somali+language+technology;Learning+through+open-source+collaboration" alt="Typing introduction"/>
@@ -78,9 +78,7 @@ currently_learning:
 </table>
 
 <p align="center">
-  <a href="https://github.com/Ayoub2046?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-All%20Repositories-123B5D?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-  </a>
+  <a href="https://github.com/Ayoub2046?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-123B5D?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
 </p>
 
 ## 🧰 Tech Stack
@@ -104,11 +102,9 @@ currently_learning:
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ayoub2046&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=39D0C8&icon_color=39D0C8&text_color=C9D1D9" alt="GitHub statistics"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoub2046&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=39D0C8&text_color=C9D1D9" alt="Most used languages"/>
 </p>
-
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=Ayoub2046&hide_border=true&background=0D1117&ring=39D0C8&fire=39D0C8&currStreakLabel=39D0C8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 </p>
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayoub2046&bg_color=0D1117&color=C9D1D9&line=39D0C8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 </p>
@@ -137,7 +133,5 @@ currently_learning:
 <div align="center">
 
   *“Building technology that solves real-world problems.”*
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,50:123B5D,100:1F6B78&height=100&section=footer" width="100%" alt="Profile footer"/>
 
 </div>
